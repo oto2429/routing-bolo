@@ -1,0 +1,10 @@
+<div class="product-container">
+  <div class="product-card" *ngFor="let product of toDoData">
+    <h2>{{ product.name }}</h2>
+    <p>Current: {{ product.current }}</p>
+    <div class="images">
+      <img *ngFor="let img of product.images" [src]="img.source" alt="Product Image" />
+    </div>
+  </div>
+</div>
+
